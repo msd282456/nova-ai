@@ -1,0 +1,27 @@
+# ─── Dependencies ─────────────────────────────────────────────
+node_modules/
+
+# ─── Environment (NEVER commit) ────────────────────────────────
+.env
+*.env.local
+
+# ─── Build artifacts ───────────────────────────────────────────
+dist/
+build/
+.vite/
+
+# ─── OS / IDE ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ─── Logs ───────────────────────────────────────────────────── 
+*.log
+logs/
+npm-debug.log*
+
+# ─── Miscellaneous ────────────────────────────────────────────
+.zencoder/
+.zenflow/
